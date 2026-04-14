@@ -80,6 +80,13 @@ App runs on `http://localhost:5173` (Vite default)
 - Payment tracking
 - Responsive UI with Tailwind CSS
 
+## Database Design
+- Designed using ER modeling principles
+- Normalized up to 3NF to eliminate redundancy
+- Enforced referential integrity using foreign keys
+
+<img width="2212" height="1207" alt="image" src="https://github.com/user-attachments/assets/065f6cb5-dbee-45bb-a0f2-e47b330a0117" />
+
 ## Usage
 1. Start MySQL and run SQL files.
 2. Set up `.env` in server/.
@@ -105,8 +112,7 @@ App runs on `http://localhost:5173` (Vite default)
 
 ## Screenshots
 - Home Page
-<img width="2212" height="1207" alt="image" src="https://github.com/user-attachments/assets/4a078a2f-672e-49c1-b719-be2789bfaae8" />
-
+<img width="1880" height="929" alt="Screenshot 2026-04-14 011501" src="https://github.com/user-attachments/assets/81123afe-4fb8-4d53-8099-b31a8ffef442" />
 
 - Dashboard
 <img width="2236" height="1202" alt="image" src="https://github.com/user-attachments/assets/23864690-5fc5-46a5-91d6-f42295aec4b9" />
@@ -118,8 +124,8 @@ App runs on `http://localhost:5173` (Vite default)
 
 ## Contributors
 - Ritesh Kumar Puri
-- Trisakha Sahoo
 - Tirtha Desai
+- Trisakha Sahoo
 - Viraj Shukla
 
 ## License
