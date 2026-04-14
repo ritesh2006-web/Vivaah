@@ -85,7 +85,7 @@ App runs on `http://localhost:5173` (Vite default)
 - Normalized up to 3NF to eliminate redundancy
 - Enforced referential integrity using foreign keys
 
-<img width="2212" height="1207" alt="image" src="https://github.com/user-attachments/assets/065f6cb5-dbee-45bb-a0f2-e47b330a0117" />
+<img width="1106" height="603" alt="image" src="https://github.com/user-attachments/assets/065f6cb5-dbee-45bb-a0f2-e47b330a0117" />
 
 ## Usage
 1. Start MySQL and run SQL files.
@@ -123,10 +123,10 @@ App runs on `http://localhost:5173` (Vite default)
 - For production: Use PM2 for server, Nginx/Vercel for frontend
 
 ## Contributors
-- Ritesh Kumar Puri
-- Tirtha Desai
-- Trisakha Sahoo
-- Viraj Shukla
+- Ritesh Puri (B124099)
+- Tirtha Desai (B124147)
+- Trisakha Sahoo (B124148)
+- Viraj Shukla (B124154)
 
 ## License
 MIT
